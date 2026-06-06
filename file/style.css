@@ -1,0 +1,129 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: "Segoe UI", sans-serif;
+}
+
+body{
+    min-height:100vh;
+    background: linear-gradient(135deg,#520f4f 0%,#22093c 35%,#0f103e 70%,#2b0d5e 100%);
+
+    padding:50px 60px;
+}
+
+/* SECTION */
+
+.artwork-section{
+    width:100%;
+}
+
+.section-header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:35px;
+}
+
+.section-header h2{
+    color:#fff;
+    font-size:32px;
+    font-weight:600;
+}
+
+.section-header a{
+    text-decoration:none;
+    color:#fff;
+    font-size:15px;
+}
+
+/* FLEXBOX CARDS */
+
+.cards-wrapper{
+    display:flex;
+    flex-wrap:wrap;
+    gap:40px;
+    justify-content:center;
+}
+
+/* CARD */
+
+.card{
+    width:260px;
+    height:300px;
+    position:relative;
+    border-radius:22px;
+    background:rgba(255,255,255,0.12);
+    transition:0.35s ease;
+    overflow:hidden;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+    box-shadow:0 15px 35px rgba(0,0,0,.4);
+}
+
+/* IMAGE */
+
+.art-img{
+    position:absolute;
+    top:16px;
+    left:16px;
+
+    width:228px;
+    height:150px;
+    object-fit:cover;
+
+    border-radius:16px;
+    border:2px solid rgba(255,255,255,.7);
+}
+
+/* TITLE */
+
+.title{
+    position:absolute;
+    left:18px;
+    top:180px;
+
+    color:#fff;
+    font-size:16px;
+    font-weight:500;
+}
+
+/* LIKES */
+
+.likes{
+    position:absolute;
+    right:16px;
+    top:185px;
+
+    color:#ddd;
+    font-size:12px;
+}
+
+/* BUTTON */
+
+.bid-btn{
+    position:absolute;
+    left:50%;
+    bottom:16px;
+    transform:translateX(-50%);
+
+    width:150px;
+    height:42px;
+
+    border-radius:30px;
+    border:2px solid #c76cff;
+
+    background:transparent;
+    color:#fff;
+    font-size:16px;
+    cursor:pointer;
+
+    transition:.3s;
+}
+
+.bid-btn:hover{
+    background:#b34fff;
+    box-shadow:0 0 15px rgba(179,79,255,.8);
+}
